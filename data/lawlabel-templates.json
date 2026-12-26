@@ -1,0 +1,78 @@
+{
+  "version": "1.0.1",
+  "sewAllowances": [
+    { "id": "0.25", "inches": 0.25, "pt": 18, "label": "0.25\" (6.4 mm) Seam Margin" },
+    { "id": "0.375", "inches": 0.375, "pt": 27, "label": "0.375\" (9.5 mm) Standard Sew-In" },
+    { "id": "0.50", "inches": 0.5, "pt": 36, "label": "0.50\" (12.7 mm) Deep Seam Allowance" }
+  ],
+  "templates": [
+    {
+      "id": "2x3",
+      "name": "2\" × 3\" Minimum Statutory",
+      "shortLabel": "2\" × 3\"",
+      "liveWidthIn": 2.0,
+      "liveHeightIn": 3.0,
+      "liveWidthPt": 144,
+      "liveHeightPt": 216,
+      "useCase": "Statutory floor (4 CCR § 1126(e)(1)); compact 1-fill decorator pillow or minimal toy tag"
+    },
+    {
+      "id": "2x375",
+      "name": "2\" × 3.75\" Plush & Throw Pillow",
+      "shortLabel": "2\" × 3.75\"",
+      "liveWidthIn": 2.0,
+      "liveHeightIn": 3.75,
+      "liveWidthPt": 144,
+      "liveHeightPt": 270,
+      "useCase": "Standard stuffed toys (1-2 fills) & throw pillows"
+    },
+    {
+      "id": "2x45",
+      "name": "2\" × 4.5\" Bedding & Pet Bed",
+      "shortLabel": "2\" × 4.5\"",
+      "liveWidthIn": 2.0,
+      "liveHeightIn": 4.5,
+      "liveWidthPt": 144,
+      "liveHeightPt": 324,
+      "useCase": "Multi-fill pet beds, comforters & quilts with finished size"
+    },
+    {
+      "id": "2x55",
+      "name": "2\" × 5.5\" Tall Sterilized / Down",
+      "shortLabel": "2\" × 5.5\"",
+      "liveWidthIn": 2.0,
+      "liveHeightIn": 5.5,
+      "liveWidthPt": 144,
+      "liveHeightPt": 396,
+      "useCase": "Down/feather pillows & sterilized wool/hair tags with permit + size + net wt"
+    },
+    {
+      "id": "3x4",
+      "name": "3\" × 4\" Wide Cushion & Comforter",
+      "shortLabel": "3\" × 4\"",
+      "liveWidthIn": 3.0,
+      "liveHeightIn": 4.0,
+      "liveWidthPt": 216,
+      "liveHeightPt": 288,
+      "useCase": "Wide upholstered furniture cushions, chair pads & comforters"
+    },
+    {
+      "id": "3x5",
+      "name": "3\" × 5\" Mattress & TB 117-2013",
+      "shortLabel": "3\" × 5\"",
+      "liveWidthIn": 3.0,
+      "liveHeightIn": 5.0,
+      "liveWidthPt": 216,
+      "liveHeightPt": 360,
+      "useCase": "Hybrid mattresses, sleeping bags, 3-6 fills & full CA TB 117-2013 statement"
+    }
+  ],
+  "canadaCompanionTag": {
+    "liveWidthIn": 2.0,
+    "liveHeightIn": 3.0,
+    "liveWidthPt": 144,
+    "liveHeightPt": 216,
+    "gapPt": 18,
+    "citation": "Canada Federal Textile Labelling Act & TLAR (C.R.C., c. 1551)"
+  }
+}

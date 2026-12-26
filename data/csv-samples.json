@@ -1,0 +1,22 @@
+{
+  "samples": [
+    {
+      "id": "plush-toy-line",
+      "name": "Plush Toy Line (4 SKUs · 2\"×3.75\")",
+      "templateId": "2x375",
+      "csv": "sku,product_label,article_type,fillings,urn,entity_role,company_name,company_address,country_of_origin,finished_size_w,finished_size_l,net_wt_lb,net_wt_oz,sterilized,sterilization_permit,include_tb117\nTOY-BEAR-12,Plush Teddy Bear 12 in,stuffed_toy,85% POLYESTER FIBERS; 15% POLYETHYLENE PELLETS,PA-19482(CN),MADE FOR,HARBOR & PINE TOY CO. LLC,\"412 MARKET ST, PHILADELPHIA, PA 19106\",CHINA,,,,,false,,false\nTOY-FOX-10,Woodland Plush Fox 10 in,stuffed_toy,100% POLYESTER FIBERS,PA-19482(CN),MADE FOR,HARBOR & PINE TOY CO. LLC,\"412 MARKET ST, PHILADELPHIA, PA 19106\",CHINA,,,,,false,,false\nTOY-BUN-14,Velvet Plush Bunny 14 in,stuffed_toy,90% POLYESTER FIBERS; 10% POLYETHYLENE PELLETS,PA-19482(CN),MADE FOR,HARBOR & PINE TOY CO. LLC,\"412 MARKET ST, PHILADELPHIA, PA 19106\",VIETNAM,,,,,false,,false\nTOY-OWL-08,Weighted Plush Owl 8 in,stuffed_toy,70% POLYESTER FIBERS; 30% POLYETHYLENE PELLETS,PA-19482(CN),MADE FOR,HARBOR & PINE TOY CO. LLC,\"412 MARKET ST, PHILADELPHIA, PA 19106\",CHINA,,,,,false,,false"
+    },
+    {
+      "id": "bedding-pillow-line",
+      "name": "Bedding & Pillow Line (4 SKUs · 2\"×4.5\")",
+      "templateId": "2x45",
+      "csv": "sku,product_label,article_type,fillings,urn,entity_role,company_name,company_address,country_of_origin,finished_size_w,finished_size_l,net_wt_lb,net_wt_oz,sterilized,sterilization_permit,include_tb117\nPIL-STD-01,Standard Cotton Batting Bed Pillow,bed_pillow,100% COTTON BATTING,CA-44812,MADE BY,SONOMA LOOM HOME TEXTILES INC.,\"1850 INDUSTRIAL PKWY, OAKLAND, CA 94607\",USA,20,26,,,false,,false\nPIL-QUN-02,Queen Fiberfill Bed Pillow,bed_pillow,100% POLYESTER FIBERS,CA-44812,MADE BY,SONOMA LOOM HOME TEXTILES INC.,\"1850 INDUSTRIAL PKWY, OAKLAND, CA 94607\",USA,20,30,,,false,,false\nDEC-SQ-18,Linen Throw Pillow 18x18,decorator_pillow,100% POLYESTER FIBER BATTING,CA-44812,MADE BY,SONOMA LOOM HOME TEXTILES INC.,\"1850 INDUSTRIAL PKWY, OAKLAND, CA 94607\",USA,,,,,false,,false\nQLT-QUN-90,All-Season Cotton Quilt,comforter_quilt,80% COTTON BATTING; 20% POLYESTER FIBERS,NY-78412,DISTRIBUTED BY,ST. LAWRENCE HOME GOODS INC.,\"310 SENECA ST, BUFFALO, NY 14204\",INDIA,90,92,,,false,,false"
+    },
+    {
+      "id": "mattress-and-pet-line",
+      "name": "Mattress & Pet Bed Line (3 SKUs · 3\"×5\")",
+      "templateId": "3x5",
+      "csv": "sku,product_label,article_type,fillings,urn,entity_role,company_name,company_address,country_of_origin,finished_size_w,finished_size_l,net_wt_lb,net_wt_oz,sterilized,sterilization_permit,include_tb117\nMAT-KNG-12,King 12-Inch Hybrid Mattress,mattress,60% POLYURETHANE FOAM PAD; 25% VISCOELASTIC POLYURETHANE FOAM; 15% POLYESTER FIBER PAD,CA-62905,MADE BY,PACIFIC CREST MATTRESS MFG CORP.,\"2400 E VERNON AVE, LOS ANGELES, CA 90058\",USA,76,80,48,0,false,,true\nPAD-QUN-03,Queen Memory Foam Mattress Pad,mattress_pad,100% VISCOELASTIC POLYURETHANE FOAM,CA-62905,MADE BY,PACIFIC CREST MATTRESS MFG CORP.,\"2400 E VERNON AVE, LOS ANGELES, CA 90058\",USA,60,80,14,8,false,,true\nPET-LRG-36,Large Orthopedic Foam Pet Bed,pet_bed,70% POLYURETHANE FOAM PAD; 30% SHREDDED POLYURETHANE FOAM,OH-51204,IMPORTED BY,BUCKEYE PAW SUPPLY INC.,\"920 GOODALE BLVD, COLUMBUS, OH 43212\",VIETNAM,36,27,,,false,,false"
+    }
+  ]
+}

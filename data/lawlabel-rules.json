@@ -1,0 +1,106 @@
+{
+  "version": "1.0.1",
+  "verifiedDate": "2026-12-26",
+  "statutoryTypography": {
+    "minLiveWidthIn": 2.0,
+    "minLiveHeightIn": 3.0,
+    "minLiveWidthPt": 144,
+    "minLiveHeightPt": 216,
+    "minCapHeightIn": 0.125,
+    "minCapHeightPt": 9.0,
+    "helveticaBoldCapRatio": 0.718,
+    "minBoldCapsFontSizePt": 12.6,
+    "inkColorHex": "#000000",
+    "englishOnlyUsFace": true,
+    "oneSidedBlankBack": true
+  },
+  "verbatimPhrases": {
+    "penaltyHeader": "UNDER PENALTY OF LAW THIS TAG NOT TO BE REMOVED EXCEPT BY THE CONSUMER",
+    "allNewMaterial": "ALL NEW MATERIAL",
+    "consistingOf": "consisting of",
+    "contentsSterilized": "CONTENTS STERILIZED",
+    "certification": "Certification is made by the manufacturer that the materials in this article are described in accordance with law.",
+    "otherInfoHeader": "OTHER INFORMATION",
+    "caTb117_2013": "THIS PRODUCT MEETS THE REQUIREMENTS OF BUREAU OF HOUSEHOLD GOODS AND SERVICES TECHNICAL BULLETIN NO. 117-2013."
+  },
+  "urnJurisdictions": [
+    { "code": "CA", "name": "California", "agency": "BHGS (4 CCR § 1126)", "toys": false, "clothing": false },
+    { "code": "CT", "name": "Connecticut", "agency": "DCP Bedding & Upholstered Furniture", "toys": false, "clothing": false },
+    { "code": "DE", "name": "Delaware", "agency": "DHSS Bedding Program", "toys": false, "clothing": false },
+    { "code": "MI", "name": "City of Detroit, Michigan", "agency": "Detroit BSEED Bedding License", "toys": false, "clothing": false },
+    { "code": "MA", "name": "Massachusetts", "agency": "DPH 105 CMR 620.000", "toys": true, "clothing": false },
+    { "code": "NY", "name": "New York", "agency": "DOS Bedding Registration", "toys": false, "clothing": false },
+    { "code": "NC", "name": "North Carolina", "agency": "NCDA&CS Sleep Products", "toys": false, "clothing": false },
+    { "code": "OH", "name": "Ohio", "agency": "Dept. of Commerce OAC 4101:6-1", "toys": true, "clothing": false },
+    { "code": "OK", "name": "Oklahoma", "agency": "OSDH Bedding Program", "toys": false, "clothing": false },
+    { "code": "PA", "name": "Pennsylvania", "agency": "L&I 34 Pa. Code § 47.316 & Act 30/2024", "toys": true, "clothing": false },
+    { "code": "RI", "name": "Rhode Island", "agency": "DBR Bedding & Upholstered Furniture", "toys": false, "clothing": false },
+    { "code": "UT", "name": "Utah", "agency": "UDAF R70-101 (eff. Oct 23 2024)", "toys": false, "clothing": true },
+    { "code": "VA", "name": "Virginia", "agency": "VDH Bedding & Upholstered Furniture", "toys": false, "clothing": false },
+    { "code": "WV", "name": "West Virginia", "agency": "WVDOL Bedding & Upholstered Furniture", "toys": false, "clothing": false }
+  ],
+  "repealedJurisdictions": [
+    { "code": "TX", "region": "Texas (USA)", "repealedDate": "2015-09-01", "note": "Texas repealed its state bedding URN registration requirement effective September 1, 2015." },
+    { "code": "ON", "region": "Ontario (Canada)", "repealedDate": "2019-07-01", "note": "Ontario O. Reg. 218/01 (TSSA Upholstered & Stuffed Articles) was repealed July 1, 2019." },
+    { "code": "MB", "region": "Manitoba (Canada)", "repealedDate": "2020-01-01", "note": "Manitoba M.R. 78/2004 (Bedding & Other Upholstered or Stuffed Articles) was repealed January 1, 2020." },
+    { "code": "QC", "region": "Quebec (Canada)", "repealedDate": "2021-12-09", "note": "Quebec CQLR c. M-5 & c. M-5, r. 1 were repealed by Bill 103 on December 9, 2021. Do NOT print fake Quebec Permis No." }
+  ],
+  "articleTypes": {
+    "stuffed_toy": { "label": "Stuffed Toy / Plush (PA/OH/MA)", "requireSize": false, "requireWeight": false, "allowOmitPct": true, "citation": "34 Pa. Code § 47.316; IABFLO 2018 Toy Guide" },
+    "decorator_pillow": { "label": "Throw / Decorator Pillow", "requireSize": false, "requireWeight": false, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9) (decorator pillows exempt from size)" },
+    "bed_pillow": { "label": "Bed Pillow", "requireSize": true, "requireWeight": false, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9) (finished size mandatory)" },
+    "comforter_quilt": { "label": "Comforter / Quilt", "requireSize": true, "requireWeight": false, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9) (finished size mandatory)" },
+    "mattress_pad": { "label": "Mattress Pad / Topper", "requireSize": true, "requireWeight": true, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9)-(10) (finished size & net fill weight mandatory)" },
+    "mattress": { "label": "Mattress / Box Spring", "requireSize": true, "requireWeight": true, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9)-(10) (finished size & net fill weight mandatory)" },
+    "sleeping_bag": { "label": "Sleeping Bag", "requireSize": true, "requireWeight": true, "allowOmitPct": false, "citation": "4 CCR § 1126(d)(9)-(10) (finished size & net fill weight mandatory)" },
+    "pet_bed": { "label": "Pet Bed / Cushion", "requireSize": false, "requireWeight": false, "allowOmitPct": false, "citation": "IABFLO Uniform Bedding / Cushion Format" },
+    "upholstered_furniture": { "label": "Upholstered Furniture / Cushion", "requireSize": false, "requireWeight": false, "allowOmitPct": false, "citation": "4 CCR § 1126(f) Type 1/2" }
+  },
+  "officialCottonTerms": [
+    "STAPLE COTTON",
+    "COTTON BATTING",
+    "COTTON FELT",
+    "COTTON LINTERS",
+    "BLENDED COTTON FELT",
+    "COTTON BY-PRODUCTS",
+    "COTTON WASTE",
+    "COTTON MILL SWEEPINGS"
+  ],
+  "officialFillingExamples": [
+    "POLYESTER FIBERS",
+    "POLYESTER FIBER BATTING",
+    "POLYESTER FIBER PAD",
+    "POLYURETHANE FOAM PAD",
+    "SHREDDED POLYURETHANE FOAM",
+    "VISCOELASTIC POLYURETHANE FOAM",
+    "POLYETHYLENE PELLETS",
+    "POLYSTYRENE BEADS",
+    "STAPLE COTTON",
+    "COTTON BATTING",
+    "COTTON FELT",
+    "COTTON LINTERS",
+    "BLENDED COTTON FELT",
+    "WHITE GOOSE DOWN (MINIMUM 75% DOWN)",
+    "GOOSE DOWN (MINIMUM 80% DOWN)",
+    "DUCK DOWN (MINIMUM 75% DOWN)",
+    "DOWN & WATERFOWL FEATHERS",
+    "WATERFOWL FEATHERS & DOWN",
+    "WATERFOWL FEATHERS",
+    "WOOL FIBERS",
+    "CURLED HORSEHAIR PAD",
+    "LATEX FOAM RUBBER",
+    "BUCKWHEAT HULLS",
+    "KAPOK FIBERS"
+  ],
+  "usa2000Tiers": [
+    { "minPct": 75, "maxPct": 100, "term": "DOWN (MINIMUM XX% DOWN)", "tolerance": "0% negative tolerance" },
+    { "minPct": 50, "maxPct": 74, "term": "DOWN & WATERFOWL FEATHERS", "tolerance": "Exact cluster % must match" },
+    { "minPct": 5, "maxPct": 49, "term": "WATERFOWL FEATHERS & DOWN", "tolerance": "Exact cluster % must match" },
+    { "minPct": 0, "maxPct": 4, "term": "WATERFOWL FEATHERS", "tolerance": "Cannot claim Down" }
+  ],
+  "secondhandConflict": {
+    "california": "4 CCR § 1126(c)(2): RED law label printed in black ink for secondhand (used) materials.",
+    "utah": "Utah R70-101-14(1)(b): YELLOW on both sides printed in black ink for secondhand articles.",
+    "v1Scope": "LawLabel Local v1.0.1 outputs WHITE 'ALL NEW MATERIAL' tags only; secondhand red/yellow state tags are intentionally excluded to prevent interstate stock violations."
+  }
+}

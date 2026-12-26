@@ -1,0 +1,15 @@
+{
+  "appName": "LawLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "4 CCR § 1125-1126 (California BHGS Uniform Law Label)",
+    "Utah Admin. Code R70-101-10/11/12/14 (eff. Oct 23 2024; ISPA 2024 & USA-2000)",
+    "Ohio Admin. Code 4101:6-1-09/11/13 (Bare Cotton Prohibition)",
+    "34 Pa. Code § 47.316-317 & PA Act 30 of 2024 (35 P.S. § 5209.1)",
+    "Canada Federal Textile Labelling Act & TLAR (C.R.C., c. 1551)"
+  ],
+  "canadaRepealDisclosure": "Cross-Border Honesty Notice: Ontario (2019), Manitoba (2020), and Quebec (Bill 103, Dec 9 2021) ALL repealed provincial stuffed-article law labels and permits. Never print fake QC/ON/MB Permis No. — use a separate bilingual Canada Federal TLAR (C.R.C., c. 1551) companion textile tag alongside your English-only one-sided US Uniform Law Label."
+}
